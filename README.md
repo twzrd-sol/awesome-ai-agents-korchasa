@@ -675,6 +675,10 @@ Table of Contents:
 
 - [novuhq/novu](https://github.com/novuhq/novu) (39082 TypeScript) - Novu is an open-source communication infrastructure that unifies notification delivery across various channels for both products and AI agents, offering a single API for multi-channel messaging, wo...
 
+### Agent Trust & Identity Verification
+
+- [TWZRD Agent Intel](https://intel.twzrd.xyz) - Trust scoring and identity verification for AI agents on Solana. Provides on-chain wallet scoring, agent preflight checks, and x402-gated trust receipts via a free streamable-HTTP MCP server. Free MCP config: `{"mcpServers":{"twzrd-agent-intel":{"url":"https://intel.twzrd.xyz/mcp"}}}`
+
 ## Simulation & Benchmarking Environments
 
 ### Multimodal Model Benchmarks
