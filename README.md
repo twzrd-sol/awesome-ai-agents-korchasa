@@ -489,7 +489,7 @@ Table of Contents:
 - [PrefectHQ/fastmcp](https://github.com/PrefectHQ/fastmcp) (25531 Python) - FastMCP offers a Pythonic framework for building Model Context Protocol (MCP) servers and clients, facilitating structured communication for AI agents and models.
 - [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist) (72863 MDX) - Front-End Checklist is an open-source quality system for modern web development, offering comprehensive best practices for humans and AI agents.
 - [trycua/cua](https://github.com/trycua/cua) (12197 Python) - c/ua is a high-performance framework that enables AI agents to control full macOS and Linux operating systems within secure, lightweight virtual containers on Apple Silicon Macs, supporting complex autonomous workflows and LLM integration.
-- [twzrd-sol/twzrd-agent-intel](https://intel.twzrd.xyz) (Solana) - TWZRD Agent Intel is a production MCP server for AI agent trust scoring on Solana. Verify agent wallet identity before x402 micropayments. Free tools: resolve_agent, score_agent, preflight_check, verify_trust_receipt. Remote streamable-http transport.
+- [TWZRD Agent Intel](https://intel.twzrd.xyz) - Trust scoring for AI agents on Solana. Verify agent wallet identity before x402 micropayments. Free MCP: `{"mcpServers":{"twzrd-agent-intel":{"url":"https://intel.twzrd.xyz/mcp"}}}`
 
 ## Multimodal AI & Vision Agents
 
